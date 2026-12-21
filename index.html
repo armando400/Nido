@@ -1,0 +1,24 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><title>Nido AI</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#f3f6f7;--card:#fff;--ink:#142b36;--line:#cfdbe0;--acc:#0b7a75}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1d25;--card:#172a34;--ink:#e6f0f2;--line:#2c4350;--acc:#35b8ad}}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.5 system-ui;display:flex;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+button,select,textarea,input{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+aside{width:230px;border-right:1px solid var(--line);padding:12px;overflow:auto;display:flex;flex-direction:column;gap:8px}
+main{flex:1;display:flex;flex-direction:column;min-width:0}
+#status{padding:8px 16px;font-size:14px;border-bottom:1px solid var(--line)}
+#view{flex:1;overflow:auto;padding:16px}
+.m{white-space:pre-wrap;max-width:720px;margin:0 auto 14px}.user{background:var(--card);padding:10px 14px;border-radius:14px}
+#bar{display:flex;gap:8px;padding:12px}#q{flex:1;resize:none}.go{background:var(--acc);color:var(--bg)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;align-items:center}
+textarea.big{width:100%;height:180px}iframe{width:100%;height:60vh;border:1px solid var(--line);background:#fff}
+@media(max-width:700px){aside{width:150px}}
+</style></head><body>
+<aside><button class="go" id="new">Nuova chat</button><button id="mem">Memoria</button><button id="tools">Strumenti</button><button id="set">Impostazioni</button><div id="hist"></div></aside>
+<main><div id="status">Modello non caricato. Apri Impostazioni.</div><div id="view"></div>
+<div id="bar"><textarea id="q" rows="2" placeholder="Scrivi un messaggio"></textarea><button class="go" id="send">Invia</button><button id="stop">Ferma</button></div></main>
+<script type="module" src="app.js"></script></body></html>
